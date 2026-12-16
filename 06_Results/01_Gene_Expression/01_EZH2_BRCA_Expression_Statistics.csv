@@ -1,0 +1,2 @@
+"Gene","Cancer","Database","Dataset","Expression_Unit","Normal_Samples","Primary_Tumor_Samples","Total_Samples","Statistical_Test","Reported_P_Value","Significance_Threshold","Significant","Expression_Direction","Access_Date","Source"
+"EZH2","BRCA","UALCAN","TCGA-BRCA","TPM",114,1097,1211,"Unpaired two-sample t-test",1.11022302462516e-16,0.05,TRUE,"Upregulated in primary tumor","2026-12-15","https://ualcan.path.uab.edu/"

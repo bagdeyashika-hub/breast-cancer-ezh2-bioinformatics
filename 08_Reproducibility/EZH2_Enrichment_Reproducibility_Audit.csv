@@ -1,0 +1,9 @@
+"File","Original_Exists","Reproduced_Exists","Content_Match","MD5_Match"
+"06_Functional_Enrichment/01_EZH2_Complete_Enrichment_Results.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/02_EZH2_Enrichment_Category_Summary.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/03_EZH2_GO_Biological_Process.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/04_EZH2_GO_Molecular_Function.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/05_EZH2_GO_Cellular_Component.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/06_EZH2_KEGG_Pathways.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/07_EZH2_Reactome_Pathways.csv",TRUE,TRUE,TRUE,TRUE
+"06_Functional_Enrichment/08_EZH2_Top_Enrichment_Terms.csv",TRUE,TRUE,TRUE,TRUE

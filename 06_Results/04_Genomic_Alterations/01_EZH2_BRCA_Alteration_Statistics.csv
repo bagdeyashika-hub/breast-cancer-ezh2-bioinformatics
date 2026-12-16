@@ -1,0 +1,6 @@
+"Alteration","Sample_Count","Total_Samples","Frequency_Percent","Gene","Dataset","Database","Access_Date"
+"Amplification",7,996,0.7028,"EZH2","TCGA BRCA PanCancer Atlas","cBioPortal","2026-12-15"
+"Deep deletion",5,996,0.502,"EZH2","TCGA BRCA PanCancer Atlas","cBioPortal","2026-12-15"
+"Mutation",3,996,0.3012,"EZH2","TCGA BRCA PanCancer Atlas","cBioPortal","2026-12-15"
+"Total altered",15,996,1.506,"EZH2","TCGA BRCA PanCancer Atlas","cBioPortal","2026-12-15"
+"Unaltered",981,996,98.494,"EZH2","TCGA BRCA PanCancer Atlas","cBioPortal","2026-12-15"

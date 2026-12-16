@@ -1,0 +1,7 @@
+"File","Required_For","Release_Status","Source"
+"01_EZH2_Network_Interactions.tsv","Network and enrichment analysis","Included - attribution required","STRING"
+"02_EZH2_Node_Degrees.tsv","Network degree validation","Included - attribution required","STRING"
+"03_EZH2_Protein_Sequences.fa","Not required by current scripts","Retained locally","STRING"
+"04_EZH2_Protein_Annotations.tsv","Not required by current scripts","Retained locally","STRING"
+"05_EZH2_Functional_Annotations.tsv","Not required by current scripts","Retained locally","STRING"
+"06_EZH2_Functional_Enrichment.tsv","Functional enrichment analysis","Withheld - permission pending","STRING"

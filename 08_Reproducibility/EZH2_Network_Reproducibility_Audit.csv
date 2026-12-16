@@ -1,0 +1,5 @@
+"File","Original_Exists","Reproduced_Exists","Content_Match","MD5_Match"
+"05_Protein_Network/01_EZH2_Protein_Centrality.csv",TRUE,TRUE,TRUE,TRUE
+"05_Protein_Network/02_EZH2_Adjacency_Matrix.csv",TRUE,TRUE,TRUE,TRUE
+"05_Protein_Network/03_EZH2_Network_Statistics.csv",TRUE,TRUE,TRUE,TRUE
+"05_Protein_Network/04_EZH2_Node_Degree_Validation.csv",TRUE,TRUE,TRUE,TRUE
